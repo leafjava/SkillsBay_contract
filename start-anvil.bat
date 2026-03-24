@@ -1,6 +1,6 @@
 @echo off
 echo ========================================
-echo 启动 Anvil 本地测试网
+echo 启动 Anvil 本地测试网（自动挖矿模式）
 echo ========================================
 echo.
 echo 默认账户:
@@ -10,4 +10,4 @@ echo.
 echo 按 Ctrl+C 停止 Anvil
 echo.
 
-anvil
+anvil --block-time 1
